@@ -5,7 +5,7 @@
 
     <h3><%= @post.title %></h3>
 
-    <p><%= @post.body %> </p>
+    <p><%= simple_format(@post.body, sanitize: true) %></p>
     
     <%= image_tag @post.get_image, width: 200 %>
     
